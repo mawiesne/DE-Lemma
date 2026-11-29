@@ -15,8 +15,8 @@ It is based on [Apache OpenNLP](https://github.com/apache/opennlp) and provides 
 - [Apache Maven](https://maven.apache.org) in version 3.6+
 
 ### Runtime
-- Java / [OpenJDK](https://adoptium.net/de/) in version 17+
-- [Apache OpenNLP](https://github.com/apache/opennlp) in version 2.1.0+ 
+- Java / [OpenJDK](https://adoptium.net/de/) in version 21+
+- [Apache OpenNLP](https://github.com/apache/opennlp) in version 3.0.0+ 
  
 #### Notes: 
 - OpenNLP releases < 2.1.0 can't reliably load the lemmatizer model files of this project! This is due to [OpenNLP-1366](https://issues.apache.org/jira/browse/OPENNLP-1366) which was detected during work for **DE-Lemma**. The bug has been fixed via [PR-427](https://github.com/apache/opennlp/pull/427) and was included in version 2.1.0. 
